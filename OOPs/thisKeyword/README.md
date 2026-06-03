@@ -1,0 +1,1 @@
+OOPs => JS is a versatile and dynamic programming language that supports multiple paradigms, including procedural, functional and object oriented programming. While JS is not purely an object oriented programming language like java or C++, it provides the tools and features to implement OOP concepts effectively.

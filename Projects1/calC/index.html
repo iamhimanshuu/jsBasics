@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="inputs">
+        <h1>Simple Calculator</h1>
+        <h3 class="result">Result</h3>
+        <select id="selectOp">
+          <strong><option value="label" hidden>Choose operation :</option></strong>
+          <option value="plus">+</option>
+          <option value="min">-</option>
+          <option value="div">/</option>
+          <option value="mul">*</option>
+        </select>
+        <input type="number" placeholder="Number 1" class="num1" />
+        <input type="number" placeholder="Number 2" class="num2" />
+      </div>
+      <div class="submitBtn">
+        <button id="btn">Submit</button>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

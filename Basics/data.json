@@ -1,0 +1,12 @@
+{
+    "name" : "Heman Singh",
+    "age" : "22",
+    "email" : "js@gmail.com",
+    "isProgrammer" : true,
+    "hobbies" : ["Reading", "Running", "Cooking"],
+    "address" : {
+        "city" : "Lucknow",
+        "Locality" : "Gokuldham Colony"
+    }
+}
+

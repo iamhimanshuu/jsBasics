@@ -1,0 +1,8 @@
+{
+    "name" : "Heman Singh",
+    "age" : 22,
+    "gender" : "M",
+    "address" : "Lucknow",
+    "qualification" : "B.E",
+    "pl" : ["Java", "JS", "HTML/CSS"]
+}
